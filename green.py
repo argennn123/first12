@@ -1,0 +1,12 @@
+MNCvIEVCAUYEVCAIUGEVCAseDC
+AEVCAIWEVDQ('AECA'
+            'VECAIE'
+            'CGVAWEOCA'
+            'WESCVA'
+            'WECAVW'
+            'ECAeC'
+            'AWESCBAE'CHAESCA
+WEC
+('AHEW'
+ 'CAWEC'
+ 'AWECA'))
